@@ -1,2 +1,2 @@
-## [Twitch API Documentation](wiki/API)
-## [Twitch iOS URI Scheme](wiki/iOS-URI-Scheme)
+## [Twitch API Documentation](/justintv/Twitch-API/)
+## [Twitch iOS URI Scheme](/justintv/Twitch-API/blob/master/iOS-URI-Scheme.md)
