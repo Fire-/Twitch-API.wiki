@@ -1,1 +1,1 @@
-## [Twitch API](/justintv/Twitch-API)
+## [Twitch API](https://github.com/justintv/Twitch-API/blob/master/README.md)
